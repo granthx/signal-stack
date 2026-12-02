@@ -76,15 +76,6 @@ python tests/test_core.py
 
 ---
 
-## Cloud Deployment (Free Tier)
-
-1. Create a free PostgreSQL database on [Neon](https://neon.tech) or [Supabase](https://supabase.com) and copy its `DATABASE_URL` (`postgresql+psycopg2://...`).
-2. Push this repository to GitHub.
-3. Deploy `server.py` on [Render](https://render.com) (free Web Service: `pip install -r requirements.txt`, start command `uvicorn server:app --host 0.0.0.0 --port $PORT`) and set `GEMINI_API_KEY`, `GROQ_API_KEY`, `DATABASE_URL`, `ENABLE_IN_PROCESS_SCHEDULER=false`, and optional `APP_PASSWORD`.
-4. Add `DATABASE_URL`, `GEMINI_API_KEY`, and `GROQ_API_KEY` in **GitHub Repository → Settings → Secrets and variables → Actions** so `.github/workflows/weekly.yml` and `.github/workflows/monthly.yml` run on schedule even when the free web host sleeps.
-
----
-
 ## Repository Structure
 
 ```text
