@@ -1,0 +1,25 @@
+name: Monthly Signal Stack Audit
+
+on:
+  schedule:
+    - cron: "30 1 1 * *"   # 1st of every month 01:30 UTC = 07:00 IST
+  workflow_dispatch: {}
+
+jobs:
+  monthly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run monthly source-health audit for all companies
+        env:
+          REQUIRE_CLOUD_DB: "true"
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python -m jobs monthly
