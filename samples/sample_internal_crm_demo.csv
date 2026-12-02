@@ -1,0 +1,9 @@
+record_id,date,channel,status,destination_country,lost_reason,customer_objection,product_request,notes
+DEMO-001,2026-11-12,Sales Call,Lost,UK,Education loan delay,"Bank took 3 weeks for sanction letter and I missed the priority university deadline","Integrated fast-track loan pre-approval","SYNTHETIC SAMPLE TEST DATA - provided solely to demonstrate internal CSV ingestion"
+DEMO-002,2026-11-14,Sales Call,Lost,UK,Visa cost and PSW uncertainty,"Worried about UK Graduate Route changes and higher IHS fees; considering Germany instead","Side-by-side total cost & post-study work comparison","SYNTHETIC SAMPLE TEST DATA"
+DEMO-003,2026-11-16,Support Chat,Open,Canada,Slow counsellor response,"Waited 4 days for SOP feedback after shortlisting universities","Live application tracker with SLA alerts","SYNTHETIC SAMPLE TEST DATA"
+DEMO-004,2026-11-18,Sales Call,Lost,UK,Education loan delay,"Competitor offered collateral-free NBFC loan tie-up within 5 days","Integrated fast-track loan pre-approval","SYNTHETIC SAMPLE TEST DATA"
+DEMO-005,2026-11-20,Support Chat,Resolved,Germany,Missing public university guidance,"Most counsellors pushed private universities instead of tuition-free German public universities","Dedicated public-university eligibility filter","SYNTHETIC SAMPLE TEST DATA"
+DEMO-006,2026-11-22,Sales Call,Lost,Canada,Visa cap anxiety,"Heard Canadian study permit caps were tightened and GIC doubled; parents want Ireland or Germany","Side-by-side total cost & post-study work comparison","SYNTHETIC SAMPLE TEST DATA"
+DEMO-007,2026-11-25,Sales Call,Won,Ireland,,"Loved transparent fee breakdown and direct university rep call","Direct alumni Q&A sessions","SYNTHETIC SAMPLE TEST DATA"
+DEMO-008,2026-11-27,Sales Call,Lost,UK,Education loan delay,"Could not arrange funds before CAS deadline","Integrated fast-track loan pre-approval","SYNTHETIC SAMPLE TEST DATA"
