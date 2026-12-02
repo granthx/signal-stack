@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SIGNAL STACK // COMPANY INTELLIGENCE ENGINE</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Structural Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-title">SIGNAL STACK</div>
+        <div class="brand-sub">COMPANY INTELLIGENCE &amp; EXECUTIVE BRIEFING ENGINE</div>
+      </div>
+
+      <div class="sidebar-block">
+        <label class="field-label" for="companySelect">ACTIVE COMPANY</label>
+        <select id="companySelect" class="input-select"></select>
+        <div id="companyMeta" class="company-meta"></div>
+        <div class="progress-wrap">
+          <div id="stageLabel" class="progress-label">STAGE [0/5]</div>
+          <div class="progress-track"><div id="stageFill" class="progress-fill" style="width:0%"></div></div>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="navList" aria-label="Primary Navigation">
+        <div class="nav-group">01 // SETUP</div>
+        <button class="nav-btn active" data-view="setup">01 / COMPANY SETUP</button>
+        <button class="nav-btn" data-view="profile">02 / INTELLIGENCE PROFILE</button>
+        <button class="nav-btn" data-view="interview">03 / AI INTERVIEW</button>
+
+        <div class="nav-group">02 // SIGNAL STACK</div>
+        <button class="nav-btn" data-view="stack">04 / SIGNAL STACK</button>
+        <button class="nav-btn" data-view="sources">05 / SOURCE MANAGER</button>
+
+        <div class="nav-group">03 // INTELLIGENCE</div>
+        <button class="nav-btn" data-view="feed">06 / INTELLIGENCE FEED</button>
+        <button class="nav-btn" data-view="brief">07 / MONDAY BRIEF</button>
+
+        <div class="nav-group">04 // SYSTEM</div>
+        <button class="nav-btn" data-view="settings">08 / SETTINGS &amp; AUTOMATION</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div id="llmStatus"></div>
+        <div id="authBox" class="auth-box hidden"></div>
+      </div>
+    </aside>
+
+    <!-- Right Main Workspace -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <button id="menuToggle" class="btn btn-sm mobile-only" type="button">[MENU]</button>
+        <div class="topbar-crumb" id="topbarCrumb">SYS // 01 / COMPANY SETUP</div>
+        <div class="topbar-right">
+          <button id="refreshViewBtn" class="btn btn-sm" type="button">REFRESH DATA</button>
+        </div>
+      </header>
+
+      <div id="busyBar" class="busy-bar hidden">
+        <span class="highlight">PROCESSING</span> <span id="busyText">Executing pipeline step...</span>
+      </div>
+
+      <div id="failureBanner" class="failure-banner hidden"></div>
+
+      <main class="main-content" id="mainContent">
+        <div class="brutal-card">LOADING SIGNAL STACK DATABASE...</div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
